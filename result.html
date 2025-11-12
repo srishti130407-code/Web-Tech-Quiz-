@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Quiz Result</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      text-align: center;
+      padding-top: 100px;
+    }
+    .result-box {
+      background-color: white;
+      display: inline-block;
+      padding: 40px 60px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px black;
+    }
+    h1 {
+      color:darkblue;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+    button {
+      background-color: darkcyan;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color:darkblue;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="result-box">
+    <h1>Your Quiz Result</h1>
+    <p id="scoreDisplay"></p>
+    <button onclick="goBack()">Try Again</button>
+  </div>
+
+  <script>
+    let score = localStorage.getItem("quizScore");
+    document.getElementById("scoreDisplay").textContent =
+      `You scored ${score} out of 15!`;
+
+    function goBack() {
+      window.location.href = "cover.html";
+    }
+  </script>
+
+</body>
+</html>

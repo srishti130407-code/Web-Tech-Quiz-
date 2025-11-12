@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Web Applications Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #1e3a8a;
+    }
+    .quiz-box {
+      background-color:white;
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+      padding: 6px 8px;
+      background-color:white;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    label:hover {
+      background-color: lightcyan;
+    }
+    button {
+      background-color:blue;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor:pointer;
+      width: 100%;
+    }
+    button:hover {
+      background-color:blue;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Web Applications Quiz</h1>
+
+  <div class="quiz-box">
+    <form id="quizForm">
+      <div class="question">
+        <p>1. What does HTML stand for?</p>
+        <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+        <label><input type="radio" name="q1" value="b"> High Text Making Language</label>
+        <label><input type="radio" name="q1" value="c"> Hyperlink Text Management Language</label>
+      </div>
+
+      <div class="question">
+        <p>2. What does CSS stand for?</p>
+        <label><input type="radio" name="q2" value="a"> Creative Style Sheets</label>
+        <label><input type="radio" name="q2" value="b"> Cascading Style Sheets</label>
+        <label><input type="radio" name="q2" value="c"> Computer Style Sheets</label>
+      </div>
+
+      <div class="question">
+        <p>3. Which protocol is used to access web pages?</p>
+        <label><input type="radio" name="q3" value="a"> FTP</label>
+        <label><input type="radio" name="q3" value="b"> HTTP</label>
+        <label><input type="radio" name="q3" value="c"> SMTP</label>
+      </div>
+
+      <div class="question">
+        <p>4. What does td tag stand for?</p>
+        <label><input type="radio" name="q4" value="a">Table Data</label>
+        <label><input type="radio" name="q4" value="b">Table Directory</label>
+        <label><input type="radio" name="q4" value="c">Table Database</label>
+      </div>
+
+      <div class="question">
+        <p>5.Which element is used to give title to a table?</p>
+        <label><input type="radio" name="q5" value="a">Title</label>
+        <label><input type="radio" name="q5" value="b">Headline</label>
+        <label><input type="radio" name="q5" value="c">Caption</label>
+      </div>
+
+      <div class="question">
+        <p>6.React.js is written in which of the following language?</p>
+        <label><input type="radio" name="q6" value="a"> C++</label>
+        <label><input type="radio" name="q6" value="b"> Java</label>
+        <label><input type="radio" name="q6" value="c"> Java Script</label>
+      </div>
+
+      <div class="question">
+        <p>7.What is the JavaScript keyword used to define a function?</p>
+        <label><input type="radio" name="q7" value="a"> var</label>
+        <label><input type="radio" name="q7" value="b"> function</label>
+        <label><input type="radio" name="q7" value="c"> let</label>
+      </div>
+
+      <div class="question">
+        <p>8.Which CSS property is used to specify the width of an element?</p>
+        <label><input type="radio" name="q8" value="a"> Width</label>
+        <label><input type="radio" name="q8" value="b"> Padding</label>
+        <label><input type="radio" name="q8" value="c"> Margin</label>
+      </div>
+
+      <div class="question">
+        <p>9.The latest HTML standard is</p>
+        <label><input type="radio" name="q9" value="a"> HTML 4.0</label>
+        <label><input type="radio" name="q9" value="b"> HTML 5.0</label>
+        <label><input type="radio" name="q9" value="c"> SGML</label>
+      </div>
+
+       <div class="question">
+        <p>10.What are variables used in JavaScript programs?</p>
+        <label><input type="radio" name="q10" value="a"> Varing randomly</label>
+        <label><input type="radio" name="q10" value="b"> Used as header files</label>
+        <label><input type="radio" name="q10" value="c"> Storing dates,numbers and other values </label>
+      </div>
+
+       <div class="question">
+        <p>11.What is Document Object Model(DOM)?</p>
+        <label><input type="radio" name="q11" value="a"> A Parser</label>
+        <label><input type="radio" name="q11" value="b"> A Coding style</label>
+        <label><input type="radio" name="q11" value="c"> None</label>
+      </div>
+
+       <div class="question">
+        <p>12.Which attribute is used to provide a unique name to an HTML element?</p>
+        <label><input type="radio" name="q12" value="a"> ID</label>
+        <label><input type="radio" name="q12" value="b"> Class</label>
+        <label><input type="radio" name="q12" value="c"> Type</label>
+      </div>
+
+      <div class="question">
+        <p>13.Which of the following attribute is used for merging two or more adjacent columns?</p>
+        <label><input type="radio" name="q13" value="a"> Cellpadding</label>
+        <label><input type="radio" name="q13" value="b"> Colspan</label>
+        <label><input type="radio" name="q13" value="c"> Cellspacing</label>
+      </div>
+
+       <div class="question">
+        <p>14.Which of the following is used to allocate and manage resources for a network?</p>
+        <label><input type="radio" name="14" value="a"> Network</label>
+        <label><input type="radio" name="q14" value="b"> Node</label>
+        <label><input type="radio" name="q14" value="c"> Server</label>
+      </div>
+
+      <div class="question">
+        <p>15.Which of the following properties is used to change the font of text?</p>
+        <label><input type="radio" name="q15" value="a"> Font-family</label>
+        <label><input type="radio" name="q15" value="b"> Font-size</label>
+        <label><input type="radio" name="q15" value="c"> Text-align</label>
+      </div>
+
+      <button type="button" onclick="submitQuiz()">Submit Quiz</button>
+    </form>
+  </div>
+
+  <script>
+    function submitQuiz() {
+      let score = 0;
+      const answers = { q1: "a", q2: "b", q3: "b", q4:"a", q5:"c" , q6:"c", q7:"b", q8:"a", q9:"b", q10:"c", q11:"c", q12:"a", q13:"b", q14:"c", q15:"a" };
+
+      for (let key in answers) {
+        let selected = document.querySelector(`input[name="${key}"]:checked`);
+        if (selected && selected.value === answers[key]) score++;
+      }
+      localStorage.setItem("quizScore", score);
+      window.location.href = "result.html"; 
+    }
+  </script>
+
+</body>
+</html>
